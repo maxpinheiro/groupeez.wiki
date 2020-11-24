@@ -1,1 +1,3 @@
 Our remote API is [Spotify's Web API](https://developer.spotify.com/documentation/web-api/), which allows you to search Spotify's database for songs, albums, artists, podcasts, etc. The search criteria is a simple query; search for the name of a song. We then display the top 10 results from the API. The details page shows more specific details for the selected song such as the title, artist(s), cover art, etc. Documentation for the API's search can be found [here](https://developer.spotify.com/documentation/web-api/reference/search/search/).
+
+NOTE: due to the way we have authorization set up, refreshing the page will remove your credentials, and thus searching Spotify's Web API will not work. If this happens, go back to the root URL and begin again.
